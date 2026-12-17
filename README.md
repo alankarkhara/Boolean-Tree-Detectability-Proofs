@@ -22,4 +22,6 @@ GitHub Actions runs the same steps, including a clean Lean build. The audit chec
 
 ## Citation and attribution
 
-Use [CITATION.cff](CITATION.cff) to cite the artifact. The conceptual contribution and mathematical formulation are the author's. The manuscript discloses AI assistance with formalization and implementation; the attached proof code is intended to be checked by the Lean kernel.
+Cite the archived [v1.0.0 proof artifact, DOI 10.5281/zenodo.25317698](https://doi.org/10.5281/zenodo.25317698), or see the [GitHub release](https://github.com/alankarkhara/Boolean-Tree-Detectability-Proofs/releases/tag/v1.0.0) and [CITATION.cff](CITATION.cff). This DOI identifies the software archive, not the manuscript. The conceptual contribution and mathematical formulation are the author's. The manuscript discloses AI assistance with formalization and implementation; the attached proof code is intended to be checked by the Lean kernel.
+
+See the [public Lean proof archive index](PROOF-ARCHIVES.md) for the three graph-coloring proof artifacts.
